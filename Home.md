@@ -5,6 +5,8 @@ The default **TextInputFormat** reads lines of text files. The **key** it emits 
 
 Another important job of the InputFormat is to divide the input data sources (e.g., input files) into fragments that make up the inputs to individual map tasks.
 
+https://github.com/ouriel26/Hadoop/blob/master/FileInputFormat.java
+
 ```java
 // Good code
 public class NLinesInputFormat extends TextInputFormat{
